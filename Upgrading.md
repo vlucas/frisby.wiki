@@ -35,7 +35,7 @@ var frisby = require('frisby');
 it('should get user Joe Schmoe', function(doneFn) {
   frisby.get(testHost + '/users/1')
     .expect('status', 200)
-    .expect('jsonContains', {
+    .expect('json', {
       id: 1,
       email: 'joe.schmoe@example.com'
     })
